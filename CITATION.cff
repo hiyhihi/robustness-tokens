@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or data splits, please cite our work."
+title: "Robustness Tokens under Adaptive Attack: Evaluating a Parameter-Efficient Defense for Frozen Vision Foundation Models"
+type: software
+authors:
+  - family-names: Vu
+    given-names: Tung
+    affiliation: Posts and Telecommunications Institute of Technology (PTIT)
+  - family-names: Le
+    given-names: Dung
+    affiliation: Posts and Telecommunications Institute of Technology (PTIT)
+  - family-names: Phan
+    given-names: Huy
+    affiliation: Posts and Telecommunications Institute of Technology (PTIT)
+  - family-names: Nguyen
+    given-names: Hieu
+    affiliation: Posts and Telecommunications Institute of Technology (PTIT)
+  - family-names: Nguyen
+    given-names: An
+    affiliation: Posts and Telecommunications Institute of Technology (PTIT)
+  - family-names: Dao
+    given-names: Quynh
+    affiliation: Posts and Telecommunications Institute of Technology (PTIT)
+repository-code: "https://github.com/hiyhihi/robustness-tokens"
+license: MIT

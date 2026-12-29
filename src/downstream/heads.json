@@ -1,0 +1,17 @@
+{
+  "dinov2_vitb14_ade20k_linear_head.pth": "7c3545c3a6f79ccc130d075dfe66e84f8c32d72d2acd31fc218f8a15cd2c7b23",
+  "dinov2_vitb14_linear4_head.pth": "4102f55746ac4037647f4d9f62882dededeb9ed67d0bf87e10b64e4066da05f8",
+  "dinov2_vitb14_linear_head.pth": "ea23eb0617ddd9e67ebfb007474d6de446ac58c50da08070bc2525eb5d57ca17",
+  "dinov2_vitb14_reg4_linear4_head.pth": "d046c4caca798f721394e4bf19e2b434061ea61fa1dea729229195ed746a1cab",
+  "dinov2_vitb14_reg4_linear_head.pth": "ee3be387fa7526fe6a3ba742818c444128a3da298af1229e007bbf5d370f44f9",
+  "dinov2_vitl14_ade20k_linear_head.pth": "59137f319d7e83c79f3253ab7bf63041f1f884e54ba865a2c7ef0046655306a0",
+  "dinov2_vitl14_linear4_head.pth": "73c5311cbe56f606deb4601363a6b96c7d5411f8b212d8ac562c5b17a92ee94f",
+  "dinov2_vitl14_linear_head.pth": "5b499079fe2c85b6b5d72cc01fe31f192e30302ef8e9c6d999a9513425abd5f1",
+  "dinov2_vitl14_reg4_linear4_head.pth": "8a92d77460b2a6ff4a5cb5b56f24c9847eb2c316962cc4485c5eac0e52ecdea7",
+  "dinov2_vitl14_reg4_linear_head.pth": "da4490f00010f63efbfacb06f65622dbaeb23899aae42d195769bc7e7f12e3f5",
+  "dinov2_vits14_ade20k_linear_head.pth": "67e10225e0bf1e2c6e8bc9e07020211ab58cbb4aa14efbaa32c52914931c4ade",
+  "dinov2_vits14_linear4_head.pth": "c00a929faf0688a1fa2151c1e38f6f54ee427521e060baa233bfc868f923cf5b",
+  "dinov2_vits14_linear_head.pth": "74d2e1e9e662cd2f614edb87866352fd956d0377f62ff2ba110e1e5e848b65b5",
+  "dinov2_vits14_reg4_linear4_head.pth": "803ce4b8dd4981545d61d0d6f5467931c755f09ec09badf6998bc1c4c2f27b43",
+  "dinov2_vits14_reg4_linear_head.pth": "63074892e02c66b322109fe472b4e3212cd29d8af4dc408df2e6493bc9efba3f"
+}
