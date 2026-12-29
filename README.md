@@ -23,6 +23,7 @@ Official code and dataset split manifests for evaluating Robustness Tokens on fr
 │   ├── data/                # Local and streaming ImageNet loaders and transforms
 │   ├── attacks/             # Fixed-step L-infinity feature-space PGD
 │   ├── training/            # Token training and training-curve plotting
+│   ├── feature_robustness/  # Feature-space robustness (T1/T2/T3) and attack-strength evaluation
 │   ├── downstream/          # ImageNet classification (PGD-CE, AutoAttack) & ADE20K segmentation
 │   ├── ablations/           # Token ablations and matched-budget baselines
 │   └── analysis/            # Statistical tests, efficiency benchmarking, and mechanism analysis
@@ -58,14 +59,10 @@ All modules are run from the repository root via `python -m`:
   ```bash
   python -m src.analysis.statistics --help
   ```
-- **A2 feature robustness and A4 attack strength (An Thanh)**
+- **Feature-space robustness and attack-strength evaluation**
   ```bash
   python -m src.feature_robustness --help
-  python -m src.feature_robustness a2 --smoke --output results/a2_a4_smoke
-  python -m src.feature_robustness a4 --smoke --output results/a2_a4_smoke
   ```
-  See [A2/A4 instructions](docs/task_a2_a4.md) for A1 artifact handoff,
-  E1 inputs, full commands, attack definitions, and Table 4/6 / Figure 3/7 exports.
 
 ## Datasets
 

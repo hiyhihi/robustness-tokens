@@ -1,4 +1,4 @@
-"""A2 (Table 4 / Figure 3) and A4 (Table 6 / Figure 7), assigned to An Thanh."""
+"""Feature-space robustness and attack-strength evaluation."""
 import argparse
 import gc
 import math
@@ -46,7 +46,7 @@ def parser():
             s.add_argument("--attack-steps", type=int, default=30)
             s.add_argument("--attack-alpha", type=fraction, default=1 / 255)
             s.add_argument("--epsilon", type=fraction, default=8 / 255)
-    s = sub.add_parser("report", help="Generate Table 4/6 and Figure 3/7 from completed runs")
+    s = sub.add_parser("report", help="Generate summary tables and plots from completed runs")
     s.add_argument("--output", type=Path, default=Path("results/a2_a4"))
     s.add_argument("--task", choices=("a2", "a4"), required=True)
     return p
